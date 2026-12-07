@@ -17,9 +17,8 @@ jobs:
     env:
       VARIANT: ${{ inputs.variant || 'healthy' }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - uses: actions/checkout@v6
+  
       - name: Build candidate image
         shell: bash
         run: |
